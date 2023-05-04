@@ -62,7 +62,7 @@ The following test cases will be executed during the testing:
 
 Tools like npm audit, and snyk should be used.
 
-### Testing Schedule
+## Testing Schedule
 
 The following testing schedule will be followed:
 * Functional testing: 2 weeks
@@ -70,7 +70,7 @@ The following testing schedule will be followed:
 * Security testing: 1 week
 * Usability testing: 1 week
 
-### Testing Deliverables
+## Testing Deliverables
 
 The following deliverables will be produced during the testing:
 * Test plan document
@@ -78,7 +78,7 @@ The following deliverables will be produced during the testing:
 * Test results report
 * Bug reports
 
-### Risks and Mitigation
+## Risks and Mitigation
 
 The following risks have been identified during the testing:
 
@@ -87,11 +87,11 @@ The following risks have been identified during the testing:
 * Security breach: Security testing will be carried out to identify vulnerabilities and exploits.
 * Integration issues: Integration testing will be carried out to ensure seamless integration with third-party tools.
 
-### Sign-Off
+## Sign-Off
 
 The final sign-off will be provided by the Danny based on the results of the testing and the acceptance criteria. Once the website release has passed all the testing stages, it will be considered ready for deployment.
 
-### Appendices
+## Appendices
 
 * Test cases document
 * Test results report
