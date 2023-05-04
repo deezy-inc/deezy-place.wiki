@@ -37,8 +37,6 @@ The following test cases will be executed during the testing:
 
 ### Functional Testing
 
-Sure! Here's the same test case in markdown table format:
-
 | Test Case ID | NOSFT001 |
 | --- | --- |
 | Test Case Name | Login Functionality Test |
