@@ -35,7 +35,7 @@ Test tools: TBD
 
 The following test cases will be executed during the testing:
 
-### Functional Testing:
+### Functional Testing
 
 * Login/Signup functionality
 * Wallet creation functionality
@@ -47,14 +47,14 @@ The following test cases will be executed during the testing:
 * Notification functionality
 * Balance display functionality
 
-### Performance Testing:
+### Performance Testing
 
 * At this point, we will just use lighthouse, but we should test:
 * Load testing to simulate concurrent user traffic
 * Stress testing to evaluate the system's ability to handle maximum load
 * Performance testing to evaluate response time
 
-### Security Testing:
+### Security Testing
 
 * Penetration testing to identify vulnerabilities and exploits
 * Vulnerability scanning to identify potential weaknesses
