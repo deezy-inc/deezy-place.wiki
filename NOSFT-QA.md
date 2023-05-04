@@ -37,15 +37,19 @@ The following test cases will be executed during the testing:
 
 ### Functional Testing
 
-* Login/Signup functionality
-* Wallet creation functionality
-* Transaction creation functionality
-* Wallet backup and recovery functionality
-* QR code scanning functionality
-* Address book functionality
-* Multi-factor authentication functionality
-* Notification functionality
-* Balance display functionality
+Sure! Here's the same test case in markdown table format:
+
+| Test Case ID | NOSFT001 |
+| --- | --- |
+| Test Case Name | Login Functionality Test |
+| Test Objective | To verify that the login functionality of the Bitcoin wallet website works correctly. |
+| Pre-conditions | - The user has a valid username and password.<br />- The user has an active internet connection<br/>- The user has an active internet connection. |
+| Test Steps | 1. Navigate to the Bitcoin wallet website. <br /> 2. Click on the "Login" button. <br /> 3. Enter the valid username and password in the provided fields.  <br /> 4. Click on the "Login" button.  <br /> 5. Verify that the user is redirected to the dashboard page. <br /> 6. Verify that the user's balance is displayed correctly. <br /> 7. Verify that the user's transaction history is displayed correctly. |
+| Expected Result | - The user is able to login successfully. <br /> - The user is redirected to the dashboard page. <br /> - The user's balance and transaction history are displayed correctly. |
+| Actual Result |  |
+| Pass/Fail | |
+| Notes | - This test case verifies the basic login functionality of the Bitcoin wallet website. |
+
 
 ### Performance Testing
 
