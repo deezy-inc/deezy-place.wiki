@@ -36,9 +36,214 @@ Test tools: TBD
 The following test cases will be executed during the testing:
 
 ### Functional Testing
-- [ ] Test #1
-- [ ] Test #2
+
+#### Case NOSFT001 - Connect Wallet
+```
+Objective: Display your *Wallet* inscriptions
+
+Pre-conditions: 
+ * Have some inscriptions in each wallet
+
+Test steps: 
+1. Click on connect wallet 
+2. Select your wallet
+
+
+Expected Result:
+* Display your wallet inscriptions
+
+Notes: Repeat this process for every wallet.
+```
+
+#### Case NOSFT002 - Disconnect Wallet
+```
+Objective: Should clean up wallet data after disconnect.
+
+Pre-conditions: 
+ * Have some inscriptions in each wallet
+
+Test steps: 
+1. Click on connect wallet 
+2. Select your some wallet
+3. Wait to see your inscriptions
+4. Disconnect
+5. Connect with a different wallet.
+
+
+Expected Result:
+1. After disconnect, it should clear up, wallet related data
+2. When connect to a different wallet, it should only show the connected wallet's ordinals
+```
+
+#### Case NOSFT003 - On sale slider
+```
+Objective: Should load some inscriptions for sale when wallet is connected
+
+Pre-conditions: 
+ * - 
+
+Test steps: 
+1. Connect your wallet
+2. It should load items, specifically non-txt inscriptions.
+
+
+Expected Result:
+1. If there is more than 5, it should start moving the slider automatically.
+```
+
+#### Case NOSFT004 - Your inscriptions
+```
+Objective: Should load your inscriptions
+
+Pre-conditions: 
+ * Have a large set of inscriptions
+
+Test steps: 
+1. Connect your wallet
+
+Expected Result:
+1. It should load all of your inscriptions
+2. Images, text, video, or whatever type your inscription is, it must be loaded.
+
+Notes: It is required, that you try out with an address or pubkey that has more than 100 inscriptions, we've broken listing inscriptions for wallets with lots of inscriptions and utxos.
+```
+
+#### Case NOSFT005 - Your inscriptions search filter
+```
+Objective: Validate inscriptions filters
+
+Pre-conditions: 
+ * Have a large set of inscriptions
+
+Test steps: 
+1. Connect your wallet
+2. Use the search box and filter by inscription id, inscription number or value
+3. Clear up the filter
+
+Expected Result:
+1. It should display matching records when filtering with the searchbox
+2. When filter is cleared, it should go back to it's normal state, and display ALL your inscriptions
+```
+
+#### Case NOSFT007 - Order your inscriptions
+```
+Objective: Validate inscriptions sort functions
+
+Pre-conditions: 
+ * Have a large set of inscriptions
+
+Test steps: 
+1. Connect your wallet
+2. Use the date, value and # controls to order your inscriptions
+
+Expected Result:
+1. Elements must be ordered based on the control you select.
+
+Notes: Might be interesting to save this as a user preference, so if he connects it's wallet back, it is already sorted by that preference.
+```
+
+#### Case NOSFT008 - Owned Inscription details
+```
+Objective: Validate that all inscription information is loaded
+
+Pre-conditions: 
+ * Have an inscription
+
+Test steps: 
+1. Click on send or in one of the cards from the main page (your inscriptions)
+
+Expected Result:
+1. Must load inscription content, and values like number.
+2. Send, sell actions must be enabled.
+
+Notes: If the inscription belongs to a collection, it should load the collection name, and icon.
+```
+
+#### Case NOSFT009 - Send inscription
+```
+Objective: Validate that the receiver gets the inscription
+
+Pre-conditions: 
+ * Have an inscription
+ * Have a secondary wallet
+
+Test steps: 
+1. Click on send to open up the modal
+2. Enter your secondary wallet address
+3. Send 
+
+Expected Result:
+1. Must display the confirmation modal. If you click in the txId or the View in mempool button, it should take you there.
+2. Close button must closed
+3. Inscription might still show up for a moment, while the tx is confirmed.
+4. Utxo should show up as unconfirmed, in the other wallet
+5. After a couple of confirmations, it should show up
+```
+
+#### Case NOSFT0010 - Boost inscription
+```
+Objective: Validate that boost feature works
+
+Pre-conditions: 
+ * Have an inscription with low value (Bellow 1000 Sats)
+ * Have a secondary wallet
+
+Test steps: 
+1. Click on send to open up the modal
+2. Enter your secondary wallet address
+3. Send
+
+Expected Result:
+1. Must not display the confirmation modal
+2. It should close the modal
+3. It should show a toast with the deezy confirmation
+```
+
+#### Case NOSFT0011 - Sell inscription
+```
+Objective: Validate that inscription is posted in nostr
+
+Pre-conditions: 
+ * Have an inscription
+ * Have a secondary wallet
+
+Test steps: 
+1. Click on sell to open up the modal
+2. Enter the amount you want to sell your inscription for
+3. Sell 
+
+Expected Result:
+1. Must display the confirmation modal. 
+2. Inscription should be displayed in the live section in the home page.
+```
+
+#### Case NOSFT0011 - Buy inscription
+```
+Objective: Buy inscriptions from the market place
+
+Pre-conditions: 
+ * Have a enough funds to buy
+ * Have at least 2 dummy UTXOS of 1000 sats each
+
+Test steps: 
+1. Click the inscription you want to buy
+2. Click the buy option to open the buy modal
+3. Pay 
+
+Expected Result:
+1. Must display the confirmation modal. 
+2. Inscription should show up in your wallet after some time
+
+Notes: Your dummy UTXOS should be *on-chain*. Buying with lighting is coming up soon.
+```
+
+
+
 ### Performance Testing
+
+- [ ] Run lighthouse for desktop, no wallet should be connected. 90+ in all the metrics is accepted
+- [ ] Run lighthouse for desktop, with wallet connected. Here metrics aren't 90+ score, so there is some work to to here.
+- [ ] Connect to a wallet with a bunch of utxos and inscriptions, load time should be fast.
 
 * At this point, we will just use lighthouse, but we should test:
 * Load testing to simulate concurrent user traffic
