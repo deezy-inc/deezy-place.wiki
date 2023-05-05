@@ -178,6 +178,8 @@ Expected Result:
 3. Inscription might still show up for a moment, while the tx is confirmed.
 4. Utxo should show up as unconfirmed, in the other wallet
 5. After a couple of confirmations, it should show up
+
+Notes: This test should be ran at least 4 times, one for each wallet we support.
 ```
 
 #### Case NOSFT0010 - Boost inscription
@@ -197,6 +199,8 @@ Expected Result:
 1. Must not display the confirmation modal
 2. It should close the modal
 3. It should show a toast with the deezy confirmation
+
+Notes: This test should be ran at least 4 times, one for each wallet we support.
 ```
 
 #### Case NOSFT0011 - Sell inscription
@@ -215,6 +219,9 @@ Test steps:
 Expected Result:
 1. Must display the confirmation modal. 
 2. Inscription should be displayed in the live section in the home page.
+
+
+Notes: This test should be ran at least 4 times, one for each wallet we support.
 ```
 
 #### Case NOSFT0011 - Buy inscription
@@ -234,10 +241,73 @@ Expected Result:
 1. Must display the confirmation modal. 
 2. Inscription should show up in your wallet after some time
 
-Notes: Your dummy UTXOS should be *on-chain*. Buying with lighting is coming up soon.
+Notes: Your dummy UTXOS should be *on-chain*.
+Notes: This test should be ran at least 4 times, one for each wallet we support.
 ```
 
+#### Case NOSFT0012 - Sign Message
+```
+Objective: Sign message using bip322
 
+Pre-conditions: 
+* Wallet should NOT be connected
+
+Test steps: 
+1. Go to the sign page
+2. Enter a message
+3. Click on sign
+4. Refresh
+5. Sign another message
+
+Expected Result:
+1. First time, must connect your wallet
+2. After refresh, with a connected wallet. it should just sign the message
+
+Notes: This test should be ran at least 4 times, one for each wallet we support.
+```
+
+#### Case NOSFT0013 - Filter Inscriptions on sale
+```
+Objective: Filter inscriptions for sell
+
+Test steps: 
+1. Go to inscriptions page
+2. Use the search box and filter by inscription id, inscription number or value
+3. Clear up the filter
+
+Expected Result:
+1. It should display matching records when filtering with the searchbox
+2. When filter is cleared, it should go back to it's normal state, and display ALL inscriptions
+3. We filter out duplicated inscriptions, so they shouldn't be a inscription with the same id twice.
+```
+
+#### Case NOSFT014 - Filter out txt inscriptions
+```
+Objective: Validate txt filter feature
+
+
+Test steps: 
+1. Go to inscriptions page
+2. Toggle the "Hide .txt" checkbox
+
+Expected Result:
+1. Inscriptions should be displayed based on that checkbox
+
+Notes: By default, we hide .txt
+```
+
+#### Case NOSFT015 - Order inscriptions on sale
+```
+Objective: Validate inscriptions sort functions
+
+
+Test steps: 
+1. Go to inscriptions page
+2. Use the date, value and # controls to order inscriptions
+
+Expected Result:
+1. Elements must be ordered based on the control you select.
+```
 
 ### Performance Testing
 
