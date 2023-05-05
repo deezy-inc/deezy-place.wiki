@@ -224,27 +224,6 @@ Expected Result:
 Notes: This test should be ran at least 4 times, one for each wallet we support.
 ```
 
-#### Case NOSFT0011 - Buy inscription
-```
-Objective: Buy inscriptions from the market place
-
-Pre-conditions: 
- * Have a enough funds to buy
- * Have at least 2 dummy UTXOS of 1000 sats each
-
-Test steps: 
-1. Click the inscription you want to buy
-2. Click the buy option to open the buy modal
-3. Pay 
-
-Expected Result:
-1. Must display the confirmation modal. 
-2. Inscription should show up in your wallet after some time
-
-Notes: Your dummy UTXOS should be *on-chain*.
-Notes: This test should be ran at least 4 times, one for each wallet we support.
-```
-
 #### Case NOSFT0012 - Sign Message
 ```
 Objective: Sign message using bip322
@@ -307,6 +286,41 @@ Test steps:
 
 Expected Result:
 1. Elements must be ordered based on the control you select.
+```
+
+#### Case NOSFT0016 - Buy inscription
+```
+Objective: Buy inscriptions from the market place
+
+Pre-conditions: 
+ * Have a enough funds to buy
+ * Have at least 2 dummy UTXOS of 1000 sats each
+
+Test steps: 
+1. Click the inscription you want to buy
+2. Click the buy option to open the buy modal
+3. Pay 
+
+Expected Result:
+1. Must display the confirmation modal. 
+2. Inscription should show up in your wallet after some time
+
+Notes: Your dummy UTXOS should be *on-chain*.
+Notes: This test should be ran at least 4 times, one for each wallet we support.
+```
+
+#### Case NOSFT0017 - Large set of utxos and inscriptions
+```
+Objective: Test out big wallets
+
+Pre-conditions: 
+ * Have a enough more than 100 UTXOS + Inscriptions
+
+Test steps: 
+1. Connect your wallet
+
+Expected Result:
+1. Must display all your inscriptions
 ```
 
 ### Performance Testing
